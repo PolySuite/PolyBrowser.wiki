@@ -9,8 +9,14 @@ This is a rundown of the important source code files for PolyBrowser, their func
 
 **pObserverHelper.js** Contains functions that observe tabs that are opened in the background (Layer 1) and opens them in PolyBrowser (Layer 2) instead.  Also observes various parts of the UI and dynamically updates them as needed.
 
-**pLoadHelper** Functions that run at startup that reposition UI elements, activate/deactivate elements and genrally prep PolyBrowser.
+**pLoadHelper.js** Functions that run at startup that reposition UI elements, activate/deactivate elements and genrally prep PolyBrowser.
 
-**pTabHelper** Builds PolyBrowser tabs and browsers and places them into the correct location within the interface.
+**pTabHelper.js** Builds PolyBrowser tabs and browsers and places them into the correct location within the interface.
 
-**pMouseHelper** Controls the effects of mouse actions on UI elements, as well as dragging to scroll horizontally between websites.
+**pMouseHelper.js** Controls the effects of mouse actions on UI elements, as well as dragging to scroll horizontally between websites.
+
+**pButtonHelper.js** Contains functions for various buttons, including browser and tab controls.
+
+**pZoomHelper.js** Controls zooming of PolyBrowser in and out, via mouse drag, UI Menu Slider or hotkeys.
+
+**pUpdateHelper.js** Checks and compares the local version with a remote server to see if an update is available.
