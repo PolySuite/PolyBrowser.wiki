@@ -6,7 +6,7 @@ PolyBrowser is compiled as a completely stand-alone browser.  However, it is arc
 
 1. A compiled version of Firefox with all branding changed to PolyBrowser (with few other changes)
 * Browser-base source code is available here
-2. A set of extensions that modifies the compiled browser to create the PolyBrowser experience (Placed in a folder within the browser directory called /distribution/bundles/) 
+2. A set of extensions that modifies the compiled browser to create the PolyBrowser experience (Placed in a folder within the browser directory called /distribution/bundles/)  
 * Most of PolyBrowser's functionality is contained in this repository (https://github.com/PolySuite/PolyBrowser/)
 * Code for PolyBrowser's about:newtab page is located here (https://github.com/PolySuite/PolyBrowser-newtab/)
 
@@ -15,7 +15,7 @@ Why is set up in this way?  This allows the code base of Firefox and PolyBrowser
 ##Getting Started
 The easiest way to get started with PolyBrowser is:  
 1. [Download and install PolyBrowser from PolyBrowser.com](https://polybrowser.com/download)  
-2. Open the /PolyBrowser/ folder that was installed and look for the folder /distribution/bundles/ (Note: It's located in /resources/ on the OSX version) You will see two folders: 
+2. Open the /PolyBrowser/ folder that was installed and look for the folder /distribution/bundles/ (Note: It's located in /resources/ on the OSX version) You will see two folders:  
 * The folder called /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ contains PolyBrowser's main code
 * The folder called /superstart/ contains the code for PolyBrowser's New Tab page 
 3. Download the source code from this repository and replace the contents of /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ with it
