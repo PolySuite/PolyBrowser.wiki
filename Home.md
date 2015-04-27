@@ -16,6 +16,9 @@ A set of extensions that modifies the compiled browser to create the PolyBrowser
 
 Why is set up in this way?  This allows the code base of Firefox and PolyBrowser to remain loosely coupled and  independent of each other.  The benefit of this setup is that as the Firefox code evolves over time, PolyBrowser doesn't need to be constantly rebuilt with each version.
 
+**The architecture of Layer 1 vs. Layer 2**  
+Most of PolyBrowser exists on Layer 2 in the PolyBrowser extension, which is literally a layer that covers that background Firefox-clone browser (Layer 1).  PolyBrowser's tabs, browser views and scrollable browser container are custom-created components that exist on Layer 2 and typically, everything happens there.  However, websites are sometimes loaded into Layer 1 (such as when clicking on a hyperlink from another application).  In this case, the website from Layer 1 is trapped, and loaded into Layer 2 instead.  See [Source Code File Contents](https://github.com/PolySuite/PolyBrowser/wiki/Source-Code-File-Contents) for more details.
+
 ##Getting Started
 The easiest way to get started with PolyBrowser is:  
 1) [Download and install PolyBrowser from PolyBrowser.com](https://polybrowser.com/download)  
