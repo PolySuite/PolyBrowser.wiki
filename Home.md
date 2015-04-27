@@ -4,10 +4,10 @@ Welcome to the PolyBrowser Open-Source Repository. </br>**Let's reimagine how pe
 ## Code Overview
 PolyBrowser is compiled as a completely stand-alone browser.  However, it is architected in the same manor as an extension of Mozilla Firefox, and is overlayed on a custom-branded version of Firefox.  So to summarize, PolyBrowser comprises two layers:  
 
-1) A compiled version of Firefox with all branding changed to PolyBrowser (with few other changes)  
+**Layer 1)** A compiled version of Firefox with all branding changed to PolyBrowser (with few other changes)  
 + Browser-base source code is available here  
 
-2) A set of extensions that modifies the compiled browser to create the PolyBrowser experience (Placed in a folder within the browser directory called /distribution/bundles/)  
+**Layer 2)**  A set of extensions that modifies the compiled browser to create the PolyBrowser experience (Placed in a folder within the browser directory called /distribution/bundles/)  
 
 + Most of PolyBrowser's functionality is contained in this repository (https://github.com/PolySuite/PolyBrowser/)
 + Code for PolyBrowser's about:newtab page is located here (https://github.com/PolySuite/PolyBrowser-newtab/)
@@ -22,6 +22,6 @@ The easiest way to get started with PolyBrowser is:
 * The folder called /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ contains PolyBrowser's main code
 * The folder called /superstart/ contains the code for PolyBrowser's New Tab page  
 
-3) Download the source code from this repository and replace the contents of /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ with it
+3) Download the source code from this repository (https://github.com/PolySuite/PolyBrowser/) and replace the contents of /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ with it
 
 That's it!  You now have the latest PolyBrowser code, and can start playing around and modifying.  Hint: After making changes to the code, hold down the Shift key (or Option on OSX) to launch in Safe Mode.  This clears the cache and ensures that you've loaded the latest code.
