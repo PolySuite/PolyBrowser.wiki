@@ -28,4 +28,5 @@ That's it!  You now have the latest PolyBrowser code, and can start playing arou
 
 ##Learning to Code PolyBrowser
 PolyBrowser is built using Firefox's extension technology.  To learn more about how this works, refer to this guide on [Developing Extensions for Firefox](https://developer.mozilla.org/en-US/Add-ons/Overlay_Extensions) 
-* Note: PolyBrowser uses XUL overlays, which Mozilla refers to as a "Legacy" type extension.
+* Note: PolyBrowser uses XUL overlays, which Mozilla refers to as a "Legacy" type extension.  
+For PolyBrowser-sepecific code, see the rest of the pages in this wiki.
