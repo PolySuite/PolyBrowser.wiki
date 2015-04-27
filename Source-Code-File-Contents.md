@@ -13,6 +13,10 @@ This is a rundown of the important source code files for PolyBrowser, their func
 
 **pTabHelper.js** Builds PolyBrowser tabs and browsers and places them into the correct location within the interface.
 
+**polyTabbrowser.xml**  This overwrites some key functions of Firefox's tabbrowser.xml to make them work for PolyBrowser (returns PolyBrowser references on Layer 2, instead of the Firefox Layer 1).  This allows Polybrowser to be compatible with Firefox's extensions, and enables some native Firefox functions to work properly as well.
+
+**browser.css**  This is how PolyBrowser overwrites the native tabbrowser.xml with our own mapping.
+
 **pMouseHelper.js** Controls the effects of mouse actions on UI elements, as well as dragging to scroll horizontally between websites.
 
 **pButtonHelper.js** Contains functions for various buttons, including browser and tab controls.
