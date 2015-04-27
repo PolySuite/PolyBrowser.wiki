@@ -1,1 +1,2 @@
-#This is a rundown of source code files for PolyBrowser
+#Source Code File Contents
+This is a rundown of the source code files for PolyBrowser, their function and contents.
