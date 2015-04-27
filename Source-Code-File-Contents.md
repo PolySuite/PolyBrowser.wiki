@@ -20,3 +20,5 @@ This is a rundown of the important source code files for PolyBrowser, their func
 **pZoomHelper.js** Controls zooming of PolyBrowser in and out, via mouse drag, UI Menu Slider or hotkeys.
 
 **pUpdateHelper.js** Checks and compares the local version with a remote server to see if an update is available.
+
+**pTabDragHelper.js** Used for dragging tabs to reorder or open into new windows.
