@@ -7,7 +7,7 @@ PolyBrowser is compiled as a completely stand-alone browser.  However, it is arc
 
 **Layer 1)**  
 A compiled version of Firefox with all branding changed to PolyBrowser (with few other changes)  
-+ Browser-base source code is available here  
++ Layer 1 Browser source code is available here (http://polysuite.com/PolyBrowser/download/polybrowser-linux-2_0.tar.gz) (1.5GB)
 
 **Layer 2)**  
 A set of extensions that modifies the compiled browser to create the PolyBrowser experience (Placed in a folder within the browser directory called /distribution/bundles/)  
