@@ -1,4 +1,4 @@
-# Building PolyBrowser
+# Compiling PolyBrowser
 As discussed in the Code Overview section of the Wiki Home Page, PolyBrowser is divided two layers.  Layer 1 is a rebranded Firefox clone, and Layer 2 contains all of PolyBrowser's functionality in extensions.  So to work on PolyBrowser, you generally don't need to do any code compiling because extensions don't require any compiling.  However, if you wish to build the Layer 1 source code, follow these steps:
 
 1) Download and Layer 1 source code here (http://polysuite.com/PolyBrowser/download/polybrowser-linux-2_0.tar.gz) (1.5GB)
@@ -13,3 +13,15 @@ As discussed in the Code Overview section of the Wiki Home Page, PolyBrowser is 
 * To understand how mozconfig works, read this Mozilla reference (https://developer.mozilla.org/en-US/docs/Configuring_Build_Options)
 
 4) Follow the Mozilla instructions to build
+
+#Assembling PolyBrowser
+Once you've compiled the source code and build the Layer 1 browser, the following steps let you assemble the full PolyBrowser experience:
+
+**Step 1**
+Add a folder/subfolder within the browser directory called /distribution/bundles/ (Goes in /resources/ on OSX) In /bundles/:
+
+* Create a folder called /{a0108b30-8567-11e1-b0c4-0800200c9a66}/ which will contain PolyBrowser's main code from [this repo](https://github.com/PolySuite/PolyBrowser/)
+* Create a folder called /superstart/ which will contains the code for PolyBrowser's New Tab page from [this repo](https://github.com/PolySuite/PolyBrowser-newtab)
+
+**Step 2**
+
