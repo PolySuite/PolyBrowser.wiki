@@ -2,6 +2,7 @@
 As discussed in the Code Overview section of the Wiki Home Page, PolyBrowser is divided two layers.  Layer 1 is a rebranded Firefox clone, and Layer 2 contains all of PolyBrowser's functionality in extensions.  So to work on PolyBrowser, you generally don't need to do any code compiling because extensions don't require any compiling.  However, if you wish to build the Layer 1 source code, follow these steps:
 
 1) Download and Layer 1 source code here (http://polysuite.com/PolyBrowser/download/polybrowser-linux-2_0.tar.gz) (1.5GB)
+
 2) Follow instructions provided by Mozilla for "Build Prerequisites" for setting up your environment to build Firefox (https://developer.mozilla.org/en-US/docs/Simple_Firefox_build)  
 
 * Skip the instructions for downloading the source code... You already have it.
