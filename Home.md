@@ -1,5 +1,5 @@
 #PolyBrowser Wiki<img src="http://polybrowser.com/wp-content/uploads/2014/02/Lens-Logo-106.png" align="right" hspace="10" vspace="6">
-Welcome to the PolyBrowser Open-Source Repository. </br>
+Welcome to the PolyBrowser Open-Source Repository.   </br>  
 **Let's re-imagine web browsing, together.**
 
 ## Code Overview
