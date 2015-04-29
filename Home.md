@@ -3,7 +3,7 @@ Welcome to the PolyBrowser Open-Source Repository.   </br>
 **Let's re-imagine web browsing, together.**
 
 ## Code Overview
-PolyBrowser is compiled as a completely stand-alone browser.  However, it is architected in the same manor as an extension of Mozilla Firefox, and is overlayed on a custom-branded version of Firefox.  So to summarize, PolyBrowser comprises two layers:  
+PolyBrowser is compiled as a completely stand-alone browser.  However, it is architected in the same manner as an extension of Mozilla Firefox, and is overlayed on a custom-branded version of Firefox.  So to summarize, PolyBrowser comprises two layers:  
 
 **Layer 1)**  
 A compiled version of Firefox with all branding changed to PolyBrowser 
