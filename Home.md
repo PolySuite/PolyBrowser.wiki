@@ -1,6 +1,6 @@
 #PolyBrowser Wiki<img src="http://polybrowser.com/wp-content/uploads/2014/02/Lens-Logo-106.png" align="right" hspace="10" vspace="6">
-Welcome to the PolyBrowser Open-Source Repository. 
-**Let's reimagine web browsing, together.**
+Welcome to the PolyBrowser Open-Source Repository. </br>
+**Let's re-imagine web browsing, together.**
 
 ## Code Overview
 PolyBrowser is compiled as a completely stand-alone browser.  However, it is architected in the same manor as an extension of Mozilla Firefox, and is overlayed on a custom-branded version of Firefox.  So to summarize, PolyBrowser comprises two layers:  
